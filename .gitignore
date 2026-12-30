@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+._*
+
+# Swift 与 Xcode 构建产物、用户状态
+.build/
+/Build/TokenMeow.app/
+/Build/TokenMeow-macOS-arm64.zip
+/Build/Acceptance/
+/Build/stage.*/
+DerivedData/
+*.xcresult/
+xcuserdata/
+*.xcuserstate
+.swiftpm/configuration/
+
+# 本地配置与凭据
+.env
+.env.*
+!.env.example
+*.local.xcconfig
+Secrets.xcconfig
+Secrets.plist
+credentials.json
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# 日志和本地用量库（含数据库辅助文件）
+*.log
+*.log.*
+Logs/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.projection
