@@ -31,7 +31,7 @@ while IFS= read -r path; do
     install_name_tool -delete_rpath "$path" "$exe"
 done < "$stage/absolute-rpaths"
 install -m 644 Scripts/Info.plist "$app/Contents/Info.plist"
-install -m 644 Assets/OrangeNap.png Docs/Zstandard-LICENSE.txt "$resources"
+install -m 644 Assets/OrangeNap.png LICENSE Docs/Zstandard-LICENSE.txt "$resources"
 swift Scripts/Icon.swift Assets/SleepyFace.png "$stage/TokenMeow.iconset"
 iconutil -c icns "$stage/TokenMeow.iconset" -o "$resources/TokenMeow.icns"
 plutil -lint "$app/Contents/Info.plist"
